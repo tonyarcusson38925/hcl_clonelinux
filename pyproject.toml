@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hcl-linux"
+version = "0.1.0"
+description = "Native Linux HCL (H3C Cloud Lab) emulator runner and topology IDE using QEMU/KVM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hcl = "hcl_linux.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hcl_linux*"]
