@@ -5,7 +5,6 @@ import json
 import os
 from pathlib import Path
 import select
-import shutil
 import socket
 import subprocess
 import sys

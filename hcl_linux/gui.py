@@ -1,7 +1,6 @@
 """GTK4 + librsvg + Vte3 visual topology workbench for HCL Linux."""
 
 import math
-import os
 from pathlib import Path
 import shlex
 import shutil
@@ -24,7 +23,7 @@ from hcl_linux.assets import initialize_assets
 from hcl_linux.config import AssetPaths
 from hcl_linux.i18n import load_lang_preference, normalize_lang, save_lang_preference, tr, tr_category, tr_model_desc
 from hcl_linux.models import DEVICE_MODELS, DeviceModel, get_model
-from hcl_linux.topology import InterfaceResolver, LinkSpec, NodeSpec, Topology
+from hcl_linux.topology import LinkSpec, NodeSpec, Topology
 from hcl_linux.vm import LabRuntime, SerialConsoleHub
 
 

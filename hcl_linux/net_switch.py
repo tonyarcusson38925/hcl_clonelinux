@@ -1,6 +1,6 @@
 """Userspace UDP virtual switch, IFMAP link state server, and PCAP writer."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 import selectors
 import socket

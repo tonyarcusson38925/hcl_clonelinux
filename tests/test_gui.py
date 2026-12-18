@@ -1,12 +1,9 @@
 """GTK4 + Rsvg + Vte GUI instantiation and Cairo render test (via gtk4-broadwayd)."""
 
 import os
-from pathlib import Path
 import subprocess
 import tempfile
 import unittest
-
-import cairo
 
 
 class TestGtk4Gui(unittest.TestCase):

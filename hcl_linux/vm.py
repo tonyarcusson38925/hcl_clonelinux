@@ -1,6 +1,5 @@
 """QEMU/KVM process orchestration, serial console multiplexing, and lab runtime."""
 
-from collections import deque
 from dataclasses import dataclass, field
 import json
 import os

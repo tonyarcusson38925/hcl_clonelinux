@@ -3,14 +3,13 @@
 from pathlib import Path
 import socket
 import subprocess
-import sys
 import tempfile
 import time
 import unittest
 
 from hcl_linux.config import AssetPaths
 from hcl_linux.net_switch import PCAP_GLOBAL_HEADER
-from hcl_linux.topology import InterfaceResolver, Topology
+from hcl_linux.topology import Topology
 from hcl_linux.vm import LabRuntime
 
 
