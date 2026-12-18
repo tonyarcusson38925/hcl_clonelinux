@@ -1,12 +1,12 @@
 # HCL Linux (`hcl-linux`)
 
-Native Linux runner and GTK4 visual workbench for **H3C Cloud Lab (HCL v5.10.4)** using QEMU/KVM, extracting disk images, Comware `simware.ipe` kernels/initrds, interface definitions, and UI icons directly from `HCL_v5.10.4-Setup.zip`.
+Unofficial native Linux compatibility runner and GTK4 visual workbench for **HCL v5.10.4** using QEMU/KVM, extracting disk images, Comware `simware.ipe` kernels/initrds, interface definitions, and UI icons directly from your local `HCL_v5.10.4-Setup.zip`.
 
-## Repository Scope
+## Repository Scope & Disclaimer
 
-This repository contains the application source code, tests, and installation/packaging scripts. It intentionally does **not** contain the HCL installer, extracted disk images, kernels, icons, device configurations, saved labs, packet captures, or packaged releases. Those files are large, machine-generated, local-only, or third-party content and are excluded by `.gitignore`.
+This repository contains **only** the open-source application source code, tests, and packaging scripts. It intentionally does **not** contain or redistribute the HCL installer, extracted disk images, kernels, icons, device configurations, saved labs, packet captures, or packaged releases. Those files are local-only or third-party content excluded by `.gitignore`.
 
-Obtain HCL v5.10.4 through the appropriate channel and comply with its license. H3C and HCL belong to their respective owners; this project is not an official H3C release.
+Obtain HCL v5.10.4 through legitimate channels and comply with its license terms. H3C and HCL are trademarks of New H3C Technologies Co., Ltd.; this project is an independent, unofficial interoperability tool and is **not** affiliated with, endorsed by, or an official H3C release.
 
 ## Requirements (Fedora / Linux)
 - `qemu-system-x86_64`, `qemu-img` (with KVM `/dev/kvm`)
@@ -98,3 +98,9 @@ tar --zstd -xf hcl-linux-0.1.0-linux-x86_64.tar.zst
 cd hcl-linux-0.1.0-linux-x86_64
 ./install.sh          # Installs into ~/.local/share/hcl-linux, ~/.local/bin/hcl, and GNOME desktop
 ```
+
+> Note: Public GitHub releases only distribute source code (`--lite`); full `.tar.zst` bundles containing local extracted images are strictly for your own personal/offline backup and must not be redistributed.
+
+## License
+
+Source code in this repository is licensed under the [MIT License](LICENSE). Third-party disk images, kernels, and binaries extracted locally by the user remain subject to their respective owners' licenses.

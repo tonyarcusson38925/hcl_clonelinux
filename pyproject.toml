@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "hcl-linux"
 version = "0.1.0"
-description = "Native Linux HCL (H3C Cloud Lab) emulator runner and topology IDE using QEMU/KVM"
+description = "Unofficial native Linux compatibility runner and GTK4 workbench for HCL"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
